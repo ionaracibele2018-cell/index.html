@@ -1,0 +1,2210 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>D'Casa Aluguel</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="header">
+
+    <div class="logo">
+        <strong>D'CASA</strong>
+        <span>ALUGUEL</span>
+    </div>
+
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#catalogo">Catálogo</a>
+
+        <button class="btn-dono" onclick="abrirCabine()">
+            🔐 Cabine do Dono
+        </button>
+    </nav>
+
+</header>
+
+
+<!-- =========================
+     INÍCIO
+========================= -->
+
+<section id="inicio" class="hero">
+
+    <div class="hero-conteudo">
+
+        <span class="subtitulo">
+            D'CASA ALUGUEL
+        </span>
+
+        <h1>
+            Tudo para deixar
+            seu evento <b>especial.</b>
+        </h1>
+
+        <p>
+            Encontre produtos para aluguel
+            com qualidade, praticidade e estilo.
+        </p>
+
+        <a href="#catalogo" class="btn-principal">
+            Ver catálogo
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     CATÁLOGO
+========================= -->
+
+<section id="catalogo" class="catalogo">
+
+    <div class="titulo">
+
+        <span>NOSSOS PRODUTOS</span>
+
+        <h2>Catálogo</h2>
+
+        <p>
+            Confira nossos produtos disponíveis
+            para aluguel.
+        </p>
+        <hr>
+
+    </div>
+
+
+    <div id="produtos" class="grid-produtos">
+
+
+        <!-- =========================
+             PRODUTO 1
+        ========================== -->
+
+        <h2>Mesas</h2>
+
+        <article class="produto" data-id="1">
+
+            <div class="produto-imagem">
+
+                <!-- COLOQUE SUA FOTO AQUI -->
+
+                <img
+                    src="boleiras/mesarustica.jpg"
+                    alt="Mesa para Evento"
+                    id="foto-1"
+                >
+
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-1">
+                    Mesa rustica.
+                </h3>
+
+                <!-- BOTÃO WHATSAPP -->
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('Mesa rustica')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+         <article class="produto" data-id="1">
+
+            <div class="produto-imagem">
+
+                <!-- COLOQUE SUA FOTO AQUI -->
+
+                <img
+                    src="boleiras/mesa.jpg"
+                    alt="Mesa para Evento"
+                    id="foto-1"
+                >
+
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-1">
+                    Mesa redonda grande.
+                </h3>
+
+                <!-- BOTÃO WHATSAPP -->
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('Mesa redonda grande')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- =========================
+             PRODUTO 2
+        ========================== -->
+
+        <h2>Champanheira</h2>
+
+        <article class="produto" data-id="2">
+
+            <div class="produto-imagem">
+
+                <img
+                    src="boleiras/campanheira-P.jpg"
+                    alt="Champanheira"
+                    id="foto-2"
+                >
+
+
+            </div>
+
+
+            <div class="produto-info">
+
+                <h3 id="nome-2">
+                    Champanheira.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('Champanheira')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+        <h2>Boleiras</h2>
+
+        <!-- =========================
+             PRODUTO 3
+        ========================== -->
+
+        <article class="produto" data-id="3">
+
+            <div class="produto-imagem">
+
+                <img
+                    src="boleiras/boleira-P.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                    Boleira prata e dourada 40cm.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('Bleira dourada e prata 40 cm')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+        <article class="produto" data-id="3">
+
+            <div class="produto-imagem">
+
+                <img
+                    src="boleiras/boleiraa-p.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                    Boleira dourada 50 cm.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('Boleira dourada 50cm')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+        <article class="produto" data-id="3">
+
+            <div class="produto-imagem">
+
+                <img
+                    src="boleiras/boleiraaa-p.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                    Boleira de vidro.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('Boleira de vidro')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+        <article class="produto" data-id="3">
+
+            <div class="produto-imagem">
+
+                <img
+                    src="boleiras/boleirasPMG.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                    Kit 3 boleiras P M G.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('Boleira P M G')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+        <article class="produto" data-id="3">
+
+            <div class="produto-imagem">
+
+                <img
+                    src="boleiras/trioboleiras.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                    Kit 3 boleiras ou doceiras.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('Boleira ou doceiras (3)')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+        <h2>Bandejas</h2>
+
+        <article class="produto" data-id="3">
+
+            <div class="produto-imagem">
+
+                <img
+                    src="boleiras/bandejasparadocesfinos.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                    Bandeja para doces finos.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('Bandejas para doces finos')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+        <article class="produto" data-id="3">
+
+            <div class="produto-imagem">
+
+                <img
+                    src="boleiras/bandejas-P.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                    kit Bandejas para doces.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('Kit Bandejas')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+        <h2>Souplasts</h2>
+
+        
+        <article class="produto" data-id="3">
+
+            <div class="produto-imagem">
+
+                <img
+                    src="boleiras/pratosouplas-p.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                    Prato souplast.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('Prato souplast')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+        <article class="produto" data-id="3">
+
+            <div class="produto-imagem">
+
+                <img
+                    src="boleiras/pratosouplastinox.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                    Prato souplast inox.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('Prato souplast inox')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+<article class="produto" data-id="3">
+
+            <div class="produto-imagem">
+
+                <img
+                    src="boleiras/souplastvermelho.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                    Prato souplast vermelho.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('Prato souplast vermelho')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+        
+        <article class="produto" data-id="3">
+
+            <div class="produto-imagem">
+
+                <img
+                    src="boleiras/souplastrattan.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                    Prato souplast rattan.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('Prato souplast rattan')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <h2>Pratos normais</h2>
+
+
+        <article class="produto" data-id="3">
+
+            <div class="produto-imagem">
+
+                <img
+                    src="boleiras/pratocomlistra.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                    Prato sobremesa com filetas douradas.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('Prato sobremesa')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+        <article class="produto" data-id="3">
+
+            <div class="produto-imagem">
+
+                <img
+                    src="boleiras/pratorasosobremesa.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                    Prato sobremesa com filetas pratas.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('Prato sobremesa com filetas pratas')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+        <article class="produto" data-id="3">
+
+            <div class="produto-imagem">
+
+                <img
+                    src="boleiras/pratocentralizado-P.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                    Prato fundo.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('Prato fundo')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+        <article class="produto" data-id="3">
+
+            <div class="produto-imagem">
+
+                <img
+                    src="boleiras/pratosrasos-P.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                    Prato raso,
+                    sobremesa,
+                    Kit xícara e pires.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('Prato sobremesa com pires')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+        <article class="produto" data-id="3">
+
+            <div class="produto-imagem">
+
+                <img
+                    src="boleiras/pratossobremesa-P.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                    Prato raso,
+                    sobremesa,
+                    Kit xícara e pires.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('Prato sobremesa com pires')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+        <article class="produto" data-id="3">
+
+            <div class="produto-imagem">
+
+                <img
+                    src="boleiras/pratorasosobremesa.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                    Prato sobremesa com filetas pratas.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('Prato sobremesa com filetas pratas')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+        article class="produto" data-id="3">
+
+            <div class="produto-imagem">
+
+                <img
+                    src="boleiras/ate400pratos.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                    Kit até 500 pratos para grandes eventos (lavagem por nossa conta).
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('Prato sobremesa com filetas pratas')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+        <h2>Kit talheres</h2>
+
+        <article class="produto" data-id="3">
+
+            <div class="produto-imagem">
+
+                <img
+                    src="boleiras/kittalher-P.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                    Kit talheres.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('Kit talheres')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+        <article class="produto" data-id="3">
+
+            <div class="produto-imagem">
+
+                <img
+                    src="boleiras/kittalherdourado-P.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                    Kit talheres dourados.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('Kit talheres dourado')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+        <article class="produto" data-id="3">
+
+            <div class="produto-imagem">
+
+                <img
+                    src="boleiras/kittalherate500unidades.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                    Kit até 500 talheres.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('Kit talheres dourado')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+        <h2>taças</h2>
+
+        <article class="produto" data-id="3">
+
+            <div class="produto-imagem">
+
+                <img
+                    src="boleiras/taçaambar-P.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                    Taça ambar.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('Taça ambar')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+        <article class="produto" data-id="3">
+
+            <div class="produto-imagem">
+
+                <img
+                    src="boleiras/taçaagua_refrigerante-P.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                    Taça água/refrigerante.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('Taça água/refrigerante')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+        <article class="produto" data-id="3">
+
+            <div class="produto-imagem">
+
+                <img
+                    src="boleiras/taçachampahe.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                    Taça champanhe.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('Taça champanhe')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+         <article class="produto" data-id="3">
+
+            <div class="produto-imagem">
+
+                <img
+                    src="boleiras/taçacerveja.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                    Taça cerveja.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('Taça cerveja')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+
+
+        <h2>Rechourds</h2>
+
+        <article class="produto" data-id="3">
+
+            <div class="produto-imagem">
+
+                <img
+                    src="boleiras/rechourds-P.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                    Rechourds.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('Rechourds')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+        <article class="produto" data-id="3">
+
+            <div class="produto-imagem">
+
+                <img
+                    src="boleiras/rechourdsalto7litro.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                    Rechourds alto 7 litros.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('Rechourds alto 7 litros')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+        <article class="produto" data-id="3">
+
+            <div class="produto-imagem">
+
+                <img
+                    src="boleiras/rechourdpedra.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                    Rechourds pedra.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('Rechourds pedra')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+        <h2>Kits xícaras e pires</h2>
+
+        <article class="produto" data-id="3">
+
+            <div class="produto-imagem">
+
+                <img
+                    src="boleiras/kitxicarapiresepratosobremesa.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                    Kit xícara e pires.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('Kit xícaras e pires')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+        <article class="produto" data-id="3">
+
+            <div class="produto-imagem">
+
+                <img
+                    src="imagens/kitcha.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                    Kit chá.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('kit chá')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+        <h2>Suqueiras</h2>
+
+        <article class="produto" data-id="3">
+
+            <div class="produto-imagem">
+
+                <img
+                    src="boleiras/suqueiras-P.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                    Suqueiras.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('Suqueiras')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+        <article class="produto" data-id="3">
+
+            <div class="produto-imagem">
+
+                <img
+                    src="imagens/jarras.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                    Jarra para sucos.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('travessa porcelana')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <h2>Doceiras</h2>
+
+        <article class="produto" data-id="3">
+
+            <div class="produto-imagem">
+
+                <img
+                    src="boleiras/doceira.jpgg.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                   Doceira.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('Suqueiras')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+        <article class="produto" data-id="3">
+
+            <div class="produto-imagem">
+
+                <img
+                    src="boleiras/comidapastel-P.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                   Doceira platinada.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('Suqueiras')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+         <article class="produto" data-id="3">
+
+            <div class="produto-imagem">
+
+                <img
+                    src="boleiras/comidasbolinho-P.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                   Doceira platinada 2 andares.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('Suqueiras')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+        <article class="produto" data-id="3">
+
+            <div class="produto-imagem">
+
+                <img
+                    src="boleiras/comidaminicoxinha-P.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                   Taça grande para salgados.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('Suqueiras')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+        <h2>Travessas</h2>
+
+        <article class="produto" data-id="3">
+
+            <div class="produto-imagem">
+
+                <img
+                    src="boleiras/travessas-G.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                  Travessa dourada.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('travessa dourada')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+        <article class="produto" data-id="3">
+
+            <div class="produto-imagem">
+
+                <img
+                    src="boleiras/travessabambum.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                  Travessa bambu.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('travessa bambu')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+        <article class="produto" data-id="3">
+
+            <div class="produto-imagem">
+
+                <img
+                    src="boleiras/variastravessas-P.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                  Travessa para frios.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('travessa para frios')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+         <article class="produto" data-id="3">
+
+            <div class="produto-imagem">
+
+                <img
+                    src="imagens/tabuasdefrios.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                  Tábua para frios.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('Tábua para frios')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+        <article class="produto" data-id="3">
+
+            <div class="produto-imagem">
+
+                <img
+                    src="imagens/travessasss.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                  Travessa porcelana.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('travessa porcelana')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+        <article class="produto" data-id="3">
+
+            <div class="produto-imagem">
+
+                <img
+                    src="imagens/Travessasparafriosos.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                  Travessa para frutas e frios.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('travessa para frios')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+        <article class="produto" data-id="3">
+
+            <div class="produto-imagem">
+
+                <img
+                    src="imagens/travessassemnadaparafrios.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                  Travessa para frutas, carnes e frios.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('travessa para frios')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+        <h2>Guardanapos</h2>
+
+
+            <div class="produto-imagem">
+
+                <img
+                    src="imagens/guardanapos.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                  Guardanapos.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('Guardanapos')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+        <article>
+
+        <div class="produto-imagem">
+
+                <img
+                    src="boleiras/guardanapoojpg.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                  Guardanapos.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('Guardanapos')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+        <h2>Passarelas</h2>
+
+        <article>
+
+        <div class="produto-imagem">
+
+                <img
+                    src="imagens/passarelas.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                  Passarela.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('passarela')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+        <h2>Vasos</h2>
+
+        <article>
+
+        <div class="produto-imagem">
+
+                <img
+                    src="boleiras/vasos4pontas.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                  Vaso 4 pontas.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('vasos 4 pontas')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+        <article>
+
+        <div class="produto-imagem">
+
+                <img
+                    src="boleiras/vasovidroparaarronjojpg.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                  Vaso de vidro arranjo.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('vaso de vidro arranjo')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+        <h2>Tapete artificial</h2>
+
+         <article>
+
+        <div class="produto-imagem">
+
+                <img
+                    src="boleiras/tapetegramaartificial.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                  Tapete grama artificial.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('Tapete grama artificial')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+        <h2>Petisqueira</h2>
+
+         <article>
+
+        <div class="produto-imagem">
+
+                <img
+                    src="boleiras/petisqueiraselfservice.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                  Petisqueira self service.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('Petisqueira self service')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+        <h2>Sushi</h2>
+
+        <article>
+
+        <div class="produto-imagem">
+
+                <img
+                    src="boleiras/peçasparasushi.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                  Peças para sushi.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('Peças para sushi')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+        <article>
+
+        <div class="produto-imagem">
+
+                <img
+                    src="boleiras/peçasparasushicomrashiebolw.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                  Pratos com rashi e bolw para sushi.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('Pratos com rashi e bolw para sushi')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+        <h2>Panelinhas de cobre</h2>
+
+        <article>
+
+        <div class="produto-imagem">
+
+                <img
+                    src="boleiras/panelinhasdecobre.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                  Panelinhas.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('Panelinhas de cobre')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+        <h2>Taça para sobremesas e antepastos</h2>
+
+        <article>
+
+        <div class="produto-imagem">
+
+                <img
+                    src="imagens/taçaparageliasedoces.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                  Taça para antepastos e sobremesas.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('taça para antepastos e sobremesas')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+        <article>
+
+        <div class="produto-imagem">
+
+                <img
+                    src="boleiras/taçass-P.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                  Taça para antepastos e sobremesas.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('taça para antepastos e sobremesas')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+        <article>
+
+        <div class="produto-imagem">
+
+                <img
+                    src="boleiras/taças-P.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                  Taça para antepastos e sobremesas.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('taça para antepastos e sobremesas')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <h2>Mini bolw</h2>
+
+        <article>
+
+        <div class="produto-imagem">
+
+                <img
+                    src="imagens/minibolw.jpg"
+                    alt="Boleira"
+                    id="foto-3"
+                >
+
+            </div>
+
+            <div class="produto-info">
+
+                <h3 id="nome-3">
+                  Mini bolw.
+                </h3>
+
+                <button
+                    class="btn-interesse"
+                    onclick="interesse('mini bolw')"
+                >
+                    <span></span>
+                    Tenho interesse
+                </button>
+
+            </div>
+
+        </article>
+
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     LOGIN DA CABINE
+========================= -->
+
+<div id="modalLogin" class="modal">
+
+    <div class="caixa-login">
+
+        <button
+            class="fechar"
+            onclick="fecharCabine()"
+        >
+            ×
+        </button>
+
+        <div class="icone">
+            🔐
+        </div>
+
+        <h2>
+            Cabine do Dono
+        </h2>
+
+        <p>
+            Área exclusiva para administrar
+            o catálogo.
+        </p>
+
+        <input
+            type="password"
+            id="senhaDono"
+            placeholder="Digite a senha"
+        >
+
+        <button
+            class="btn-principal"
+            onclick="entrarCabine()"
+        >
+            Entrar
+        </button>
+
+        <div id="mensagemErro" class="erro"></div>
+
+    </div>
+
+</div>
+
+
+<!-- =========================
+     PAINEL DO DONO
+========================= -->
+
+<div id="modalAdmin" class="modal">
+
+    <div class="painel-admin">
+
+        <button
+            class="fechar"
+            onclick="fecharAdmin()"
+        >
+            ×
+        </button>
+
+        <div class="admin-topo">
+
+            <div>
+
+                <span>
+                    PAINEL ADMINISTRATIVO
+                </span>
+
+                <h2>
+                    Cabine do Dono
+                </h2>
+
+            </div>
+
+            <button
+                class="btn-sair"
+                onclick="sairCabine()"
+            >
+                Sair
+            </button>
+
+        </div>
+
+
+        <div class="admin-grid">
+
+            <div class="admin-form">
+
+                <h3>
+                    Editar produto
+                </h3>
+
+                <label>
+                    Produto
+                </label>
+
+                <select id="produtoSelecionado">
+
+                    <option value="1">
+                        Produto 1
+                    </option>
+
+                    <option value="2">
+                        Produto 2
+                    </option>
+
+                    <option value="3">
+                        Produto 3
+                    </option>
+
+                </select>
+
+
+                <label>
+                    Nome
+                </label>
+
+                <input
+                    type="text"
+                    id="nomeEditar"
+                >
+
+
+                <label>
+                    Preço
+                </label>
+
+                <input
+                    type="number"
+                    id="precoEditar"
+                    step="0.01"
+                >
+
+
+                <label>
+                    Descrição
+                </label>
+
+                <textarea
+                    id="descricaoEditar"
+                ></textarea>
+
+
+                <button
+                    class="btn-principal btn-salvar"
+                    onclick="salvarProduto()"
+                >
+                    💾 Salvar alterações
+                </button>
+
+            </div>
+
+
+            <div class="admin-fotos">
+
+                <h3>
+                    📸 Fotos
+                </h3>
+
+                <div class="aviso">
+
+                    <strong>
+                        Até 300 fotos
+                    </strong>
+
+                    <p>
+                        As imagens podem ser colocadas
+                        diretamente pelo programador
+                        no HTML.
+                    </p>
+
+                </div>
+
+                <div class="estrutura">
+
+                    <h4>
+                        Pasta das imagens
+                    </h4>
+
+                    <code>
+                        imagens/produto1.jpg
+                    </code>
+
+                    <code>
+                        imagens/produto2.jpg
+                    </code>
+
+                    <code>
+                        imagens/produto3.jpg
+                    </code>
+
+                    <p>
+                        Para adicionar mais produtos,
+                        copie um cartão de produto no HTML.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- =========================
+     RODAPÉ
+========================= -->
+
+<footer>
+
+    <div class="logo">
+        <strong>D'CASA</strong>
+        <span>ALUGUEL</span>
+    </div>
+
+    <p>
+        © 2026 D'Casa Aluguel
+    </p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
